@@ -32,7 +32,10 @@
     </nav>
 
     <div class="hud-actions">
-      <button id="lang-toggle" class="lang-btn mono" type="button" aria-label="Switch language">EN / JP</button>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button id="btn-en" class="lang-opt active" type="button">EN</button>
+        <button id="btn-jp" class="lang-opt" type="button">日本語</button>
+      </div>
       <div class="hud-status">
         <span class="status-dot"></span>
         <span class="mono">CSE '27 • JLPT N4→N3</span>
@@ -55,7 +58,7 @@
           I build <span class="typing-target" id="typing-target">AI &amp; Full-Stack Systems</span><span class="cursor">|</span>
         </h1>
 
-        <p class="hero-sub" data-en="4th-year B.Tech Computer Science student specializing in Big Data Analytics with a minor in Finance. Researching Vision Transformers &amp; Linux Kernel performance, shipping RAG &amp; ML apps, and preparing for JLPT N4 (Feb 2027) → N3 (June 2027)." data-jp="はじめまして、ディクシャ・ポカレルと申します。SRM大学AP校でコンピュータサイエンス（ビッグデータ解析専攻・金融副専攻）を学ぶ4年生です。Vision TransformerやLinuxカーネルの研究、RAG・機械学習アプリの開発に取り組んでおり、2027年2月にJLPT N4、2027年6月の卒業までにN3取得を目指しています。">
+        <p class="hero-sub" data-en="4th-year B.Tech Computer Science student specializing in Big Data Analytics with a minor in Finance. Researching Vision Transformers &amp; Linux Kernel performance, shipping RAG &amp; ML apps, and preparing for JLPT N4 (Feb 2027) → N3 (June 2027)." data-jp="はじめまして、ディクシャ・ポカレルです。SRM大学APの4年生で、ビッグデータとファイナンスを勉強しています。AIやウェブアプリを作っています。今、日本語のN4を勉強しています（2027年2月ごろ合格したいです）。卒業の6月までにN3を取りたいです。">
           4th-year B.Tech Computer Science student specializing in <strong>Big Data Analytics</strong> with a minor in <strong>Finance</strong>.
           Researching Vision Transformers &amp; Linux Kernel performance, shipping RAG &amp; ML apps, and preparing for JLPT N4 (Feb 2027) → N3 (June 2027).
         </p>
@@ -113,7 +116,7 @@
     <section id="about" class="section">
       <div class="section-head">
         <span class="mono accent">01 // PLAYER STATS</span>
-        <h2>About &amp; Languages</h2>
+        <h2 data-en="About &amp; Languages" data-jp="わたしについて・ことば">About &amp; Languages</h2>
       </div>
       <div class="about-grid">
         <div class="glass card">
@@ -162,7 +165,7 @@
     <section id="experience" class="section">
       <div class="section-head">
         <span class="mono accent">02 // WORK QUESTS</span>
-        <h2>Internship Experience</h2>
+        <h2 data-en="Internship Experience" data-jp="インターンシップ">Internship Experience</h2>
       </div>
       <div class="glass card quest-card">
         <div class="quest-top">
@@ -183,7 +186,7 @@
     <section id="research" class="section">
       <div class="section-head">
         <span class="mono accent">03 // RESEARCH LAB</span>
-        <h2>Academic Research</h2>
+        <h2 data-en="Academic Research" data-jp="けんきゅう">Academic Research</h2>
       </div>
       <div class="cards-2">
         <article class="glass card">
@@ -214,7 +217,7 @@
     <section id="projects" class="section">
       <div class="section-head">
         <span class="mono accent">04 // INVENTORY</span>
-        <h2>Featured Projects</h2>
+        <h2 data-en="Featured Projects" data-jp="つくったもの">Featured Projects</h2>
       </div>
 
       <div class="filter-bar" role="tablist" aria-label="Filter projects">
@@ -302,7 +305,7 @@
     <section id="skills" class="section">
       <div class="section-head">
         <span class="mono accent">05 // SKILL TREE</span>
-        <h2>Technical Arsenal</h2>
+        <h2 data-en="Technical Arsenal" data-jp="つかえるぎじゅつ">Technical Arsenal</h2>
       </div>
       <div class="skills-grid">
         <div class="glass card">
@@ -326,7 +329,7 @@
     <section id="contact" class="section">
       <div class="glass card contact-card">
         <span class="mono accent">06 // CONTACT</span>
-        <h2>Let's Connect</h2>
+        <h2 data-en="Let's Connect" data-jp="れんらくさき">Let's Connect</h2>
         <p class="muted">Open to internships, ML/Full-Stack collaborations, and research discussions.</p>
         <div class="contact-links">
           <a href="mailto:dikshyapokhrel44@gmail.com" class="btn btn-primary">dikshyapokhrel44@gmail.com</a>

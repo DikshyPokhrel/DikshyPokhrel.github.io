@@ -60,15 +60,20 @@ filterBtns.forEach((btn) => {
 });
 
 // EN / JP Language Toggle
-const langBtn = document.getElementById('lang-toggle');
-let currentLang = 'en';
+const btnEn = document.getElementById('btn-en');
+const btnJp = document.getElementById('btn-jp');
 
-if (langBtn) {
-  langBtn.addEventListener('click', () => {
-    currentLang = currentLang === 'en' ? 'jp' : 'en';
-    langBtn.textContent = currentLang === 'en' ? 'EN / JP' : 'JP / EN';
-    document.querySelectorAll('[data-en][data-jp]').forEach((el) => {
-      el.textContent = el.dataset[currentLang];
-    });
+function setLanguage(lang) {
+  if (btnEn && btnJp) {
+    btnEn.classList.toggle('active', lang === 'en');
+    btnJp.classList.toggle('active', lang === 'jp');
+  }
+  document.querySelectorAll('[data-en][data-jp]').forEach((el) => {
+    el.textContent = el.dataset[lang];
   });
+}
+
+if (btnEn && btnJp) {
+  btnEn.addEventListener('click', () => setLanguage('en'));
+  btnJp.addEventListener('click', () => setLanguage('jp'));
 }
