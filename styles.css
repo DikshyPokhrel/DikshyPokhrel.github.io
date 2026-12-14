@@ -464,6 +464,15 @@ body {
   display: none;
 }
 
+.project-thumb {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
 .project-top {
   display: flex;
   justify-content: space-between;
