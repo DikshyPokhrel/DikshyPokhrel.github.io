@@ -58,3 +58,17 @@ filterBtns.forEach((btn) => {
     });
   });
 });
+
+// EN / JP Language Toggle
+const langBtn = document.getElementById('lang-toggle');
+let currentLang = 'en';
+
+if (langBtn) {
+  langBtn.addEventListener('click', () => {
+    currentLang = currentLang === 'en' ? 'jp' : 'en';
+    langBtn.textContent = currentLang === 'en' ? 'EN / JP' : 'JP / EN';
+    document.querySelectorAll('[data-en][data-jp]').forEach((el) => {
+      el.textContent = el.dataset[currentLang];
+    });
+  });
+}

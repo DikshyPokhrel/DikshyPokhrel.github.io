@@ -123,6 +123,28 @@ body {
   color: var(--pink-soft);
 }
 
+.hud-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lang-btn {
+  background: rgba(255, 77, 141, 0.14);
+  color: var(--pink-soft);
+  border: 1px solid var(--border);
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.lang-btn:hover {
+  background: var(--pink);
+  color: #fff;
+}
+
 .hud-status {
   display: flex;
   align-items: center;

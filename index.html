@@ -23,17 +23,20 @@
     </a>
 
     <nav class="nav-links" aria-label="Primary">
-      <a href="#about">Stats</a>
-      <a href="#experience">Quests</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Inventory</a>
-      <a href="#skills">Skill Tree</a>
-      <a href="#contact">Connect</a>
+      <a href="#about" data-en="About" data-jp="自己紹介">About</a>
+      <a href="#experience" data-en="Experience" data-jp="職歴">Experience</a>
+      <a href="#research" data-en="Research" data-jp="研究">Research</a>
+      <a href="#projects" data-en="Projects" data-jp="プロジェクト">Projects</a>
+      <a href="#skills" data-en="Skills" data-jp="スキル">Skills</a>
+      <a href="#contact" data-en="Contact" data-jp="連絡先">Contact</a>
     </nav>
 
-    <div class="hud-status">
-      <span class="status-dot"></span>
-      <span class="mono">LVL 20 • CSE '27</span>
+    <div class="hud-actions">
+      <button id="lang-toggle" class="lang-btn mono" type="button" aria-label="Switch language">EN / JP</button>
+      <div class="hud-status">
+        <span class="status-dot"></span>
+        <span class="mono">CSE '27 • JLPT N4→N3</span>
+      </div>
     </div>
   </header>
 
@@ -42,7 +45,7 @@
     <section id="hero" class="hero section">
       <div class="hero-content">
         <div class="hud-pill">
-          <span class="pill-tag">PLAYER PROFILE</span>
+          <span class="pill-tag">PROFILE</span>
           <span>SRM University-AP • Big Data Analytics &amp; Finance</span>
         </div>
 
@@ -52,23 +55,24 @@
           I build <span class="typing-target" id="typing-target">AI &amp; Full-Stack Systems</span><span class="cursor">|</span>
         </h1>
 
-        <p class="hero-sub">
+        <p class="hero-sub" data-en="4th-year B.Tech Computer Science student specializing in Big Data Analytics with a minor in Finance. Researching Vision Transformers &amp; Linux Kernel performance, shipping RAG &amp; ML apps, and preparing for JLPT N4 (Feb 2027) → N3 (June 2027)." data-jp="はじめまして、ディクシャ・ポカレルと申します。SRM大学AP校でコンピュータサイエンス（ビッグデータ解析専攻・金融副専攻）を学ぶ4年生です。Vision TransformerやLinuxカーネルの研究、RAG・機械学習アプリの開発に取り組んでおり、2027年2月にJLPT N4、2027年6月の卒業までにN3取得を目指しています。">
           4th-year B.Tech Computer Science student specializing in <strong>Big Data Analytics</strong> with a minor in <strong>Finance</strong>.
-          Researching Vision Transformers &amp; Linux Kernel performance, shipping RAG &amp; ML apps, and leveling up in Japanese (JLPT N4 → N3).
+          Researching Vision Transformers &amp; Linux Kernel performance, shipping RAG &amp; ML apps, and preparing for JLPT N4 (Feb 2027) → N3 (June 2027).
         </p>
 
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">Explore Inventory</a>
-          <a href="https://github.com/DikshyPokhrel" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub Profile</a>
+          <a href="#projects" class="btn btn-primary" data-en="View Projects" data-jp="プロジェクトを見る">View Projects</a>
+          <a href="Dikshya_Pokharel_Resume.pdf" download class="btn btn-ghost" data-en="Download Resume (PDF)" data-jp="履歴書 (PDF)">Download Resume (PDF)</a>
+          <a href="https://github.com/DikshyPokhrel" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
           <a href="https://www.linkedin.com/in/dikshya-pokhrel-33194929b/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
         </div>
       </div>
 
       <!-- Character Card -->
-      <aside class="character-card glass" aria-label="Character Stats">
+      <aside class="character-card glass" aria-label="Profile Summary">
         <div class="card-header">
-          <span class="mono accent">CHARACTER_CARD.JSON</span>
-          <span class="rank-badge">S-TIER</span>
+          <span class="mono accent">PROFILE_SUMMARY</span>
+          <span class="rank-badge">2027 GRAD</span>
         </div>
         <div class="stat-rows">
           <div class="stat-row">
@@ -229,7 +233,7 @@
           <h3>InsightLens</h3>
           <p>
             AI-powered customer review analytics tool using semantic search (FAISS + SentenceTransformers),
-            DistilBERT sentiment analysis, and LLaMA 3 summary insights.
+            DistilBERT sentiment analysis, and LLaMA 3 summary insights. <strong>My Role:</strong> Built the React UI, CSV parser, and FastAPI integration.
           </p>
           <div class="tech-tags">
             <span>Python</span><span>FastAPI</span><span>React</span><span>FAISS</span><span>LLaMA 3</span>
@@ -265,7 +269,7 @@
           <h3>Yatri Ride Share</h3>
           <p>
             Inter-city ride-sharing platform with ride search, booking, JWT authentication,
-            driver/user profiles, and REST APIs.
+            and REST APIs. <strong>My Role:</strong> Developed the responsive React frontend and API service layer.
           </p>
           <div class="tech-tags">
             <span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>JWT</span>
@@ -289,24 +293,6 @@
           </div>
           <div class="project-links">
             <a href="https://github.com/DikshyPokhrel/SESMIC-HAZARD-DETECTION" target="_blank" rel="noopener noreferrer">View Repo →</a>
-          </div>
-        </article>
-
-        <article class="glass card project-card" data-category="archive">
-          <div class="project-top">
-            <span class="mono accent">INTERNSHIP ARCHIVE</span>
-            <span class="badge">Practice</span>
-          </div>
-          <h3>2nd-Year Practice Projects</h3>
-          <p>
-            Collection of warm-up frontend &amp; Node.js tasks (Blucci, Dashboards, Hotel UIs)
-            assigned by my internship mentor before production work.
-          </p>
-          <div class="tech-tags">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/DikshyPokhrel/internship-practice-projects" target="_blank" rel="noopener noreferrer">View Archive →</a>
           </div>
         </article>
       </div>
@@ -339,7 +325,7 @@
     <!-- Contact -->
     <section id="contact" class="section">
       <div class="glass card contact-card">
-        <span class="mono accent">06 // MULTIPLAYER</span>
+        <span class="mono accent">06 // CONTACT</span>
         <h2>Let's Connect</h2>
         <p class="muted">Open to internships, ML/Full-Stack collaborations, and research discussions.</p>
         <div class="contact-links">
