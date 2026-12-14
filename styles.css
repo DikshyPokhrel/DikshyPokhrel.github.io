@@ -129,28 +129,32 @@ body {
   gap: 10px;
 }
 
-.lang-switch {
+.lang-switch-btn {
   display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(244, 114, 182, 0.12);
+  color: var(--pink-soft);
   border: 1px solid var(--border);
   border-radius: 999px;
-  overflow: hidden;
-  background: rgba(255, 255, 255, 0.04);
-}
-
-.lang-opt {
-  background: transparent;
-  color: var(--muted);
-  border: none;
-  padding: 5px 12px;
-  font-size: 0.8rem;
+  padding: 6px 14px;
+  font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.2s;
 }
 
-.lang-opt.active {
+.lang-switch-btn:hover {
   background: var(--pink);
-  color: #fff;
+  color: #000;
+  border-color: var(--pink);
+}
+
+.lang-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pink);
 }
 
 .hud-status {
